@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">FEBlinds Global</title>
+  <desc id="desc">Premium B2B window coverings manufacturer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2b28"/>
+      <stop offset="0.58" stop-color="#173f3a"/>
+      <stop offset="1" stop-color="#b88a43"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f7f2"/>
+      <stop offset="1" stop-color="#d8d0c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#f8f7f2" stroke-width="1">
+    <path d="M0 110h1200M0 220h1200M0 330h1200M0 440h1200M0 550h1200"/>
+    <path d="M150 0v630M300 0v630M450 0v630M600 0v630M750 0v630M900 0v630M1050 0v630"/>
+  </g>
+  <g transform="translate(760 98)">
+    <rect x="0" y="0" width="300" height="430" rx="4" fill="#101917" opacity="0.45"/>
+    <rect x="28" y="28" width="244" height="374" fill="url(#shade)"/>
+    <g fill="#173f3a" opacity="0.38">
+      <rect x="42" y="52" width="216" height="14"/>
+      <rect x="42" y="92" width="216" height="14"/>
+      <rect x="42" y="132" width="216" height="14"/>
+      <rect x="42" y="172" width="216" height="14"/>
+      <rect x="42" y="212" width="216" height="14"/>
+      <rect x="42" y="252" width="216" height="14"/>
+      <rect x="42" y="292" width="216" height="14"/>
+      <rect x="42" y="332" width="216" height="14"/>
+    </g>
+  </g>
+  <text x="92" y="180" fill="#b88a43" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4">B2B WINDOW COVERINGS</text>
+  <text x="92" y="288" fill="#ffffff" font-family="Arial, sans-serif" font-size="76" font-weight="700">FEBlinds Global</text>
+  <text x="92" y="360" fill="#ffffff" opacity="0.72" font-family="Arial, sans-serif" font-size="30">Founded in 2004 · Factory in Beijing, China</text>
+  <text x="92" y="424" fill="#ffffff" opacity="0.72" font-family="Arial, sans-serif" font-size="30">20+ years manufacturing expertise</text>
+</svg>

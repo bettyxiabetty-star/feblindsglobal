@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Modern window coverings showroom and manufacturing detail</title>
+  <desc id="desc">Layered blinds, architectural windows, and production-inspired lines</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ebe6dc"/>
+      <stop offset="0.56" stop-color="#f8f7f2"/>
+      <stop offset="1" stop-color="#cfc5b4"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173f3a"/>
+      <stop offset="1" stop-color="#0f2b28"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d2a85b"/>
+      <stop offset="1" stop-color="#8f682c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1800" height="1100" fill="url(#room)"/>
+  <path d="M0 780h1800v320H0z" fill="#d8d0c2"/>
+  <path d="M1110 0h690v1100h-690z" fill="#c8bfaf"/>
+  <g opacity="0.42">
+    <rect x="1160" y="90" width="480" height="720" fill="#f8f7f2"/>
+    <rect x="1194" y="130" width="412" height="640" fill="#e7e1d6"/>
+    <g fill="#173f3a" opacity="0.36">
+      <rect x="1218" y="156" width="364" height="18"/>
+      <rect x="1218" y="216" width="364" height="18"/>
+      <rect x="1218" y="276" width="364" height="18"/>
+      <rect x="1218" y="336" width="364" height="18"/>
+      <rect x="1218" y="396" width="364" height="18"/>
+      <rect x="1218" y="456" width="364" height="18"/>
+      <rect x="1218" y="516" width="364" height="18"/>
+      <rect x="1218" y="576" width="364" height="18"/>
+      <rect x="1218" y="636" width="364" height="18"/>
+      <rect x="1218" y="696" width="364" height="18"/>
+    </g>
+  </g>
+  <g transform="translate(670 130)">
+    <rect width="310" height="650" fill="#101917" opacity="0.22"/>
+    <rect x="28" y="28" width="254" height="594" fill="#f3eee5"/>
+    <path d="M28 28h254v594H28z" fill="url(#green)" opacity="0.12"/>
+    <g fill="#b88a43" opacity="0.38">
+      <rect x="54" y="70" width="202" height="12"/>
+      <rect x="54" y="116" width="202" height="12"/>
+      <rect x="54" y="162" width="202" height="12"/>
+      <rect x="54" y="208" width="202" height="12"/>
+      <rect x="54" y="254" width="202" height="12"/>
+      <rect x="54" y="300" width="202" height="12"/>
+      <rect x="54" y="346" width="202" height="12"/>
+      <rect x="54" y="392" width="202" height="12"/>
+      <rect x="54" y="438" width="202" height="12"/>
+      <rect x="54" y="484" width="202" height="12"/>
+      <rect x="54" y="530" width="202" height="12"/>
+    </g>
+  </g>
+  <g transform="translate(1030 170)">
+    <rect width="250" height="610" fill="#101917" opacity="0.18"/>
+    <rect x="24" y="24" width="202" height="562" fill="#efe8db"/>
+    <g opacity="0.32" fill="#173f3a">
+      <rect x="50" y="58" width="150" height="22"/>
+      <rect x="50" y="112" width="150" height="22"/>
+      <rect x="50" y="166" width="150" height="22"/>
+      <rect x="50" y="220" width="150" height="22"/>
+      <rect x="50" y="274" width="150" height="22"/>
+      <rect x="50" y="328" width="150" height="22"/>
+      <rect x="50" y="382" width="150" height="22"/>
+      <rect x="50" y="436" width="150" height="22"/>
+      <rect x="50" y="490" width="150" height="22"/>
+    </g>
+  </g>
+  <g opacity="0.2" stroke="#173f3a" stroke-width="2">
+    <path d="M0 830h1800"/>
+    <path d="M120 880h710M960 880h720"/>
+    <path d="M980 0v1100M1110 0v1100"/>
+  </g>
+  <g transform="translate(1080 805)">
+    <rect x="0" y="0" width="360" height="86" fill="url(#green)"/>
+    <rect x="28" y="26" width="168" height="12" fill="url(#gold)"/>
+    <rect x="28" y="50" width="260" height="10" fill="#f8f7f2" opacity="0.52"/>
+  </g>
+</svg>
